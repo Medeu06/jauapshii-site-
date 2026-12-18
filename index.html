@@ -1,1 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JAUAPSHII — AI-администратор 24/7 для бизнеса</title>
+  <link rel="stylesheet" href="css/styles.css" />
 
+  <!-- ВСТАВЬТЕ СЮДА КОД СЧЁТЧИКА ЯНДЕКС.МЕТРИКИ (metrika.yandex.ru) -->
+  <!--
+  <script type="text/javascript">
+    ...
+  </script>
+  -->
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" data-nav="home">JAUAPSHII<span>✳</span></a>
+      <nav class="nav" id="mainNav">
+        <a href="#home" data-nav="home" data-i18n="nav_home">Главная</a>
+        <a href="#project" data-nav="project" data-i18n="nav_project">О проекте</a>
+        <a href="#landings" data-nav="landings" data-i18n="nav_landings">Лендинги</a>
+        <a href="#team" data-nav="team" data-i18n="nav_team">О нас</a>
+        <a href="#news" data-nav="news" data-i18n="nav_news">Новости</a>
+        <a href="#gallery" data-nav="gallery" data-i18n="nav_gallery">Галерея</a>
+        <a href="#contacts" data-nav="contacts" data-i18n="nav_contacts">Контакты</a>
+      </nav>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="kz">KZ</button>
+      </div>
+      <button class="burger" id="burgerBtn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ГЛАВНАЯ -->
+    <section id="home" class="section active">
+      <div class="container hero">
+        <div class="badge" data-i18n="hero_badge">KBTU INCUBATION • 2026</div>
+        <h1 data-i18n="hero_title">AI-администратор 24/7 для сферы услуг</h1>
+        <p class="subtitle" data-i18n="hero_sub">Каждое обращение — шанс на запись. Голос + WhatsApp + автоматическая запись в CRM и календарь.</p>
+        <div class="hero-actions">
+          <a href="#contacts" class="btn btn-primary" data-nav="contacts" data-i18n="cta_pilot">Запросить бесплатный пилот</a>
+          <a href="#landings" class="btn btn-outline" data-nav="landings" data-i18n="cta_segments">Решения по нишам</a>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card"><strong>15+</strong><span data-i18n="stat_custdev">интервью с владельцами салонов</span></div>
+          <div class="stat-card"><strong>5</strong><span data-i18n="stat_pilots">потенциальных пилотных площадок</span></div>
+          <div class="stat-card"><strong>&lt;1.2 с</strong><span data-i18n="stat_latency">задержка ответа прототипа</span></div>
+          <div class="stat-card"><strong>24/7</strong><span data-i18n="stat_work">приём звонков и WhatsApp</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- О ПРОЕКТЕ -->
+    <section id="project" class="section">
+      <div class="container">
+        <h2 data-i18n="project_title">О проекте</h2>
+        <p class="lead" data-i18n="project_desc">JAUAPSHII закрывает 3 главные боли бизнеса: пропущенные звонки, медленные ответы в WhatsApp и ошибки ручной записи.</p>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>01 / START</h3>
+            <p class="price">25 000 ₸ / мес</p>
+            <p>200 мин + 500 WA</p>
+          </div>
+          <div class="card featured">
+            <h3>02 / PRO</h3>
+            <p class="price">45 000 ₸ / мес</p>
+            <p>500 мин + 1 500 WA</p>
+          </div>
+          <div class="card">
+            <h3>03 / ENTERPRISE</h3>
+            <p class="price">от 90 000 ₸ / мес</p>
+            <p data-i18n="ent_limits">Индивидуальные лимиты</p>
+          </div>
+        </div>
+
+        <div class="card roi-box">
+          <h3 data-i18n="roi_title">Калькулятор окупаемости (тариф PRO — 45 000 ₸)</h3>
+          <label for="marginInput" data-i18n="roi_label">Маржинальный доход с 1 визита (₸):</label>
+          <input type="number" id="marginInput" value="5000" min="500" step="500" />
+          <p class="roi-result">
+            <span data-i18n="roi_need">Для окупаемости нужно:</span>
+            <strong id="roiCount">9</strong>
+            <span data-i18n="roi_visits">дополнительных визитов в месяц</span>
+          </p>
+        </div>
+
+        <div class="card video-box">
+          <h3 data-i18n="video_title">Демо-видео о стартапе</h3>
+          <p data-i18n="video_note">Замените ссылку ниже на ваш ролик с YouTube:</p>
+          <div class="video-placeholder">
+            <iframe width="100%" height="360" src="https://www.youtube.com/embed/ejKV_ez1qnc" title="JAUAPSHII Demo" frameborder="0" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЛЕНДИНГИ ПО СЕГМЕНТАМ -->
+    <section id="landings" class="section">
+      <div class="container">
+        <h2 data-i18n="landings_title">Лендинги под клиентские сегменты</h2>
+        <div class="seg-tabs">
+          <button class="seg-btn active" data-seg="beauty">BEAUTY</button>
+          <button class="seg-btn" data-seg="health">HEALTH</button>
+          <button class="seg-btn" data-seg="auto">AUTO</button>
+        </div>
+
+        <div id="segContent" class="card seg-card">
+          <h3 id="segTitle">Салоны красоты</h3>
+          <p id="segText">Больше записей к мастерам даже после закрытия. Стартовый сегмент: Алматы.</p>
+          <a href="#contacts" class="btn btn-primary" data-nav="contacts" data-i18n="cta_pilot">Запросить бесплатный пилот</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- О НАС (КОМАНДА) -->
+    <section id="team" class="section">
+      <div class="container">
+        <h2 data-i18n="team_title">Команда, которая строит продукт</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Сейдали Медеу</h3>
+            <p class="role">CEO / Product Lead</p>
+            <p data-i18n="ceo_desc">Продуктовая стратегия, интервью с бизнесом, продажи и пилоты.</p>
+          </div>
+          <div class="card">
+            <h3>Қалауов Қажымұхан</h3>
+            <p class="role">CTO / Lead AI Engineer</p>
+            <p data-i18n="cto_desc">AI/ML, голосовой стек, архитектура интеграций и техническое качество.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- НОВОСТИ (7 ВЕХ) -->
+    <section id="news" class="section">
+      <div class="container">
+        <h2 data-i18n="news_title">Новости и трекшн (7 вех)</h2>
+        <div class="timeline">
+          <div class="card"><strong>01.</strong> <span data-i18n="m1">Старт в KBTU Incubation и формирование идеи JAUAPSHII.</span></div>
+          <div class="card"><strong>02.</strong> <span data-i18n="m2">Сбор команды (CEO Медеу + CTO Қажымұхан) и распределение ролей.</span></div>
+          <div class="card"><strong>03.</strong> <span data-i18n="m3">Проведение 15+ CustDev-интервью с владельцами салонов красоты в Алматы.</span></div>
+          <div class="card"><strong>04.</strong> <span data-i18n="m4">Сборка первого прототипа: запись в календарь с задержкой &lt;1.2 сек.</span></div>
+          <div class="card"><strong>05.</strong> <span data-i18n="m5">Проработка гибридного модуля WhatsApp + голос.</span></div>
+          <div class="card"><strong>06.</strong> <span data-i18n="m6">Договорённости с 5 потенциальными пилотными площадками.</span></div>
+          <div class="card"><strong>07.</strong> <span data-i18n="m7">Выход на Final Demo Day и запуск сбора заявок на бесплатный пилот.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ГАЛЕРЕЯ -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2 data-i18n="gallery_title">Галерея</h2>
+        <div class="grid-3">
+          <div class="card gallery-item">KBTU Incubation / Demo Day</div>
+          <div class="card gallery-item">CustDev &amp; Interviews</div>
+          <div class="card gallery-item">MVP Voice + WhatsApp</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section id="contacts" class="section">
+      <div class="container">
+        <h2 data-i18n="contacts_title">Контакты</h2>
+        <div class="grid-2">
+          <div class="card">
+            <p><strong>Email:</strong> jauapshii.ai@gmail.com</p>
+            <p><strong>Телефон:</strong> +7 707 048 90 97</p>
+            <p><strong>Instagram / Telegram:</strong> @jauapshii</p>
+            <p><strong>Сайт:</strong> jauapshii.netlify.app</p>
+            <form id="leadForm" class="lead-form">
+              <input type="text" placeholder="Имя / Название бизнеса" required />
+              <input type="tel" placeholder="+7 7XX XXX XX XX" required />
+              <button type="submit" class="btn btn-primary" data-i18n="cta_send">Оставить заявку</button>
+              <p id="formMsg" class="form-msg"></p>
+            </form>
+          </div>
+          <div class="card map-box">
+            <iframe
+              src="https://maps.google.com/maps?q=KBTU%20Almaty&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="300"
+              style="border:0; border-radius: 10px;"
+              allowfullscreen=""
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 JAUAPSHII • KBTU Incubation • Almaty, Kazakhstan</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
